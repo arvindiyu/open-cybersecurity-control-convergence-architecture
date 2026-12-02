@@ -11,7 +11,7 @@ Each control is an atomic, testable statement with a stable ID. For every contro
 
 Each family closes with its contributors, assumptions, alternative implementations, and claim references.
 
-**Provenance markers**
+## Provenance markers
 
 - No marker: carried from the source canvases, wording neutralized.
 - **(corrected)**: carried from the source but changed for accuracy. The claim register explains why.

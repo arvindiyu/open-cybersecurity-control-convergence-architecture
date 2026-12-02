@@ -120,6 +120,8 @@
 | AISDLC | AI Secure Development Life Cycle. A shorthand used in this paper, not a standardized term. Maps to SSDF, SP 800-218A, and AI RMF |
 | AISVS | OWASP Artificial Intelligence Security Verification Standard ([R-12](references.md#r-12)) |
 | ASVS | OWASP Application Security Verification Standard ([R-08](references.md#r-08)) |
+| CC BY-SA 4.0 | Creative Commons Attribution-ShareAlike 4.0 International, the license for this repository's content ([LICENSE](../LICENSE)) |
+| MIT License | Permissive software license used for this repository's code ([LICENSE-CODE](../LICENSE-CODE)) |
 | CSF | NIST Cybersecurity Framework ([R-05](references.md#r-05)) |
 | GRC | Governance, risk, and compliance |
 | MCP | Model Context Protocol: connects model hosts to servers exposing tools, resources, and prompts ([R-22](references.md#r-22)) |

@@ -2,12 +2,14 @@
 
 This template is a neutral version of the source capability matrix. The source recorded one organization's current state as Strong, Partial, or Gap per capability. Here the status columns are blank, so any organization can complete them.
 
-**How to use**
+## How to use
 
 1. For each row, record coverage as `Strong`, `Partial`, `Gap`, or `N/A`.
 2. Record how the capability is delivered today: in-house build, commercial product, managed service, or none. Do not record product names in this repository.
 3. Record the forward action as `Keep`, `Expand`, `Add`, or `Close gap`. These are the four forward-posture verbs used in the source.
 4. Every `Gap` on a Required-tier control in [controls.md](controls.md) becomes an open decision.
+
+## Coverage matrix
 
 | Domain | Capability | Lifecycle stage | Roles | Controls | Coverage | Delivered by | Forward action |
 |---|---|---|---|---|---|---|---|

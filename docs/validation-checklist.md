@@ -78,10 +78,9 @@ Each of these was absent or under-specified in the sources:
 | Every role has a defined operating owner | auto | Pass |
 | Diagram sources match embedded copies | auto | Pass |
 | Every acronym is defined in the glossary | auto | Pass |
-| Mermaid syntax renders | review | See the repository README for rendering. Diagrams use only flowchart, sequence, and state diagram syntax |
+| Mermaid syntax parses | auto | Pass. All 29 diagrams parsed with the Mermaid 11 parser on 2026-12-02. Image rendering was not tested. Diagrams use only flowchart, sequence, and state diagram syntax |
 
 ## Known open items
 
-- Choose a license.
 - Confirm the functional-team ownership assignments with the adopting organization ([C-016](claim-register.md#c-016)).
 - Re-verify the sources marked **Cited** and **Unverified** before external publication.

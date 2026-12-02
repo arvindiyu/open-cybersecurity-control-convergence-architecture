@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Arvind Janardhanan
 """Consistency, completeness, and neutrality checks for the control-map whitepaper.
 
 Usage: python3 scripts/validate_whitepaper.py
@@ -55,7 +57,7 @@ BANNED_OUTSIDE_REFERENCES = [
 ACRONYM_ALLOW = {
     "L0", "L1", "L2", "L3", "ID", "IDS", "WF", "OR", "AND", "TLDR",
     "JSON", "XML", "PDF", "URL", "ISO", "IEC", "ECMA", "DOI", "ACM",
-    "SP", "CSWP", "NIST", "TC54", "LF", "UTC", "README", "WHITEPAPER",
+    "SP", "CSWP", "NIST", "TC54", "LF", "UTC", "README", "WHITEPAPER", "LICENSE", "LICENSE-CODE",
 }
 
 FENCE_RE = re.compile(r"```.*?```", re.S)
@@ -254,12 +256,12 @@ def check_registers(files: list[Path]) -> None:
     }
     defined: dict[str, set[str]] = {}
     for key, (path, pat) in registers.items():
-        heads = re.findall(rf"^### ({pat})\b", path.read_text(), re.M)
+        heads = re.findall(rf"^#{{2,3}} ({pat})\b", path.read_text(), re.M)
         if len(heads) != len(set(heads)):
             errors.append(f"{rel(path)}: duplicate IDs")
         defined[key] = set(heads)
     claim_text = registers["C"][0].read_text()
-    for block in re.split(r"^### ", claim_text, flags=re.M)[1:]:
+    for block in re.split(r"^## ", claim_text, flags=re.M)[1:]:
         cid = block.split()[0]
         t = re.search(r"\*\*Type:\*\*\s*(.+)", block)
         if not t or t.group(1).strip() not in CLAIM_TYPES:
@@ -323,7 +325,7 @@ def check_acronyms(files: list[Path], roles: set[str], controls: dict[str, dict]
     glossary = (ROOT / "docs/glossary.md").read_text()
     terms: set[str] = set()
     for row in table_rows(glossary)[1:]:
-        for t in re.split(r",\s*|/", row[0]):
+        for t in re.split(r",\s*|/|\s+", row[0]):
             terms.add(t.strip())
     known = terms | roles | ACRONYM_ALLOW
     prefixes = {cid.split("-")[0] for cid in controls}

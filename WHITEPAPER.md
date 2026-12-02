@@ -7,6 +7,8 @@
 | **Status** | For review. Standards versions verified as of this date ([references](docs/references.md)) |
 | **Audience** | Security architecture, application security, cloud security, security operations, platform engineering, AI platform, governance and compliance |
 | **Scope** | Controls from the developer workstation to runtime, edge, endpoint, identity, SaaS, AI systems, and security operations |
+| **Author** | Arvind Janardhanan ([@arvindiyu](https://github.com/arvindiyu)) |
+| **License** | © 2026 Arvind Janardhanan. [CC BY-SA 4.0](LICENSE). Reuse requires credit; published adaptations must use the same license |
 
 ## How to read this paper
 
@@ -62,7 +64,7 @@ The design goal is to change the unit of work delivered to an asset owner from *
 
 **Out of scope:** physical security, operational technology, product selection, and organization-specific current state. A blank [capability coverage template](model/capability-coverage.md) is provided for current-state assessment instead.
 
-**Principles**
+### Principles
 
 1. Roles are contracts. Products are evaluated per role against the [role-to-product test](model/roles.md#role-to-product-evaluation-test).
 2. Every stage has exactly one authority. That is a design recommendation, not a law ([C-004](docs/claim-register.md#c-004)).

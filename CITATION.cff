@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use or adapt this work, please credit it as below."
+title: "From Many Reports to Few Fixes: A Vendor-Neutral Control Architecture for Code, Cloud, Endpoint, and AI Security"
+authors:
+  - given-names: Arvind
+    family-names: Janardhanan
+    alias: arvindiyu
+version: 0.1.0
+date-released: 2026-12-01
+license: CC-BY-SA-4.0
+keywords:
+  - application security
+  - security controls
+  - control architecture
+  - AI security
+  - vendor-neutral
+preferred-citation:
+  type: report
+  title: "From Many Reports to Few Fixes: A Vendor-Neutral Control Architecture for Code, Cloud, Endpoint, and AI Security"
+  authors:
+    - given-names: Arvind
+      family-names: Janardhanan
+      alias: arvindiyu
+  year: 2026
+  version: 0.1.0
+  license: CC-BY-SA-4.0
