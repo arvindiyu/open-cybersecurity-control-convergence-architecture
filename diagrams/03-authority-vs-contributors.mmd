@@ -1,0 +1,18 @@
+flowchart TB
+  subgraph Stage["Stage: inline web and API traffic"]
+    WAAP["WAAP: authority<br/>decides allow, block, challenge"]
+  end
+  APIS["APIS: API inventory and schemas"] -->|context| WAAP
+  CDR["CDR: runtime context"] -->|context| WAAP
+  TIC["TIC: signatures and bot feeds"] -->|enrichment| WAAP
+  WAAP -->|"Plane Event: edge.block"| SIEM["SIEM: event sink"]
+
+  subgraph Observers["Same attack, six observers"]
+    O1["WAAP sees an injection payload"]
+    O2["APIS sees business-logic abuse"]
+    O3["CSS sees an unparameterized query"]
+    O4["CPP sees an exposed vulnerable workload"]
+    O5["ITDR sees a misused credential"]
+    O6["EDR sees an anomalous database process"]
+  end
+  Observers -->|"grouped by asset_id and root_cause_id"| RCA["One Root-Cause Alert"]

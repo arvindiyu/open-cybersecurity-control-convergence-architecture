@@ -1,0 +1,40 @@
+flowchart LR
+  subgraph DEVSIDE["Development side: AGB"]
+    IDE["Coding assistant policy<br/>approved assistants, tool-server allowlist"]
+    BOM["AI-BOM<br/>models, prompts, datasets, tools"]
+    EVAL["Evaluation and adversarial tests"]
+    REG["Model registry and use policy"]
+  end
+
+  subgraph IDENTITY["Identity"]
+    AID["Agent identity with owner"]
+    DEL["Delegation: on-behalf-of, scoped, short-lived"]
+  end
+
+  subgraph RUNTIME["Runtime enforcement"]
+    GW["AI gateway<br/>input and output guardrails, defense in depth"]
+    MCP["Model Context Protocol tool boundary<br/>per-tool authorization, consent"]
+    A2A["Agent2Agent boundary<br/>authenticated peers, bounded delegation"]
+    SBX["Sandbox and egress allowlist"]
+  end
+
+  subgraph POSTURE["Runtime posture: AISPM"]
+    INV["Deployed AI inventory"]
+    BEH["Agent behavior and attack paths"]
+  end
+
+  SDL[("Security data lake<br/>redacted prompts, tool calls, decisions")]
+
+  REG --> GW
+  BOM --> INV
+  IDE --> MCP
+  AID --> MCP
+  AID --> A2A
+  DEL --> A2A
+  GW --> SDL
+  MCP --> SDL
+  A2A --> SDL
+  SBX --> SDL
+  SDL --> BEH
+  BEH -->|"Root-Cause Alert"| OWNER["AI workload owner: register, constrain, remediate"]
+  EVAL --> REG

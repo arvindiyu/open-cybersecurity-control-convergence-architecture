@@ -1,0 +1,11 @@
+flowchart LR
+  C["Control decision<br/>gate, admission, block, detection"] --> PE["Plane Event"]
+  PE --> EV[("Immutable evidence<br/>hash, signer, time, retention")]
+  EV --> PACK["Evidence Pack<br/>per release or incident"]
+  PACK --> MAP["Framework mapping<br/>SSDF practices, SLSA levels, CSF 2.0 outcomes"]
+  MAP --> ASSURE["Independent assurance"]
+  ASSURE -->|"control gaps"| GOVN["Control authority register and exceptions"]
+  PE --> COV["Coverage and freshness metrics"]
+  COV -->|"degraded coverage"| GOVN
+  INC["Incident lessons"] --> GOVN
+  GOVN -->|"new or tuned control"| C

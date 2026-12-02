@@ -1,0 +1,12 @@
+flowchart TB
+  A["Raw findings and events<br/>every role, many consoles<br/>(illustrative: tens of thousands per month)"]
+  B["Asset-tagged<br/>same volume, now addressable by asset_id and owner_id"]
+  C["Per-asset risk records<br/>deduplicated and grouped by root cause<br/>(illustrative: hundreds)"]
+  D["Validated priority<br/>reachability, exposure, exploitability evidence<br/>(illustrative: tens per service)"]
+  E["Root-cause fixes<br/>one pull request, IaC change, rotation, or rule per cause"]
+  F["Owner action in existing workflow<br/>merge, defer with expiry, or request help, all recorded"]
+  A -->|"AOG stamps keys"| B
+  B -->|"ASPM correlates"| C
+  C -->|"RED and runtime context; demote, never delete"| D
+  D -->|"GRN composes fix"| E
+  E -->|"routed by owner_id"| F

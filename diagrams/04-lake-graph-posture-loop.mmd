@@ -1,0 +1,17 @@
+sequenceDiagram
+  autonumber
+  participant CP as Control point
+  participant SDL as Security data lake
+  participant AOG as Asset and ownership graph
+  participant ASPM as Posture and correlation
+  participant OWN as Asset owner
+  CP->>SDL: Plane Event or Finding with join keys and quality fields
+  SDL->>AOG: Unresolved identifiers for asset and owner resolution
+  AOG-->>SDL: asset_id, owner_id, business_risk, relations
+  SDL->>ASPM: Normalized, asset-tagged findings
+  ASPM->>ASPM: Cluster by root cause, add reachability and exploitability
+  ASPM-->>SDL: Root-Cause Alert, priority, Triage Decisions
+  ASPM->>OWN: One action per root cause
+  OWN-->>ASPM: Merge, defer with expiry, or request help
+  ASPM-->>SDL: Outcome written as evidence
+  SDL-->>CP: Policy or detection update, closing the loop

@@ -1,0 +1,43 @@
+flowchart LR
+  subgraph CP["Control points: one authority per stage"]
+    direction TB
+    DEV["Developer: DWC"]
+    SRC["Source: SCP"]
+    BLD["Build: PSS"]
+    ART["Artifact: AAC"]
+    CLD["Cloud: CPP"]
+    RUN["Runtime: CDR"]
+    EDG["Edge and API: WAAP and APIS"]
+    EPI["Endpoint and Identity: EPP, EDR, ITDR"]
+    NET["Network and SaaS: NGFW, SASE, CASB"]
+  end
+
+  subgraph AIR["AI security control plane rail"]
+    direction TB
+    AGB["AGB: AI-BOM, model policy, tool allowlist"]
+    AISPM["AISPM: runtime AI posture, agent behavior"]
+    GW["Policy enforcement points: AI gateway, tool proxy"]
+  end
+
+  NORM["Normalize: asset_id, owner_id, control_id, applied_at, observed_at, evidence_ref"]
+  SDL[("Security data lake: raw telemetry, normalized findings, immutable evidence")]
+
+  subgraph CORE["Correlate"]
+    direction TB
+    AOG["AOG: asset and ownership graph"]
+    ASPM["ASPM: root cause, priority, routing"]
+    RED["RED: attack validation"]
+  end
+
+  ACT["Owner action: one pull request, ticket, block, or isolate per root cause"]
+  SOC["SOC: SIEM correlation and SOAR response"]
+
+  CP -->|"Plane Events and Findings"| NORM
+  AIR -->|"AI telemetry"| NORM
+  NORM --> SDL
+  SDL <-->|"two-way: signals in, decisions back"| CORE
+  CORE -->|"Root-Cause Alert"| ACT
+  SDL --> SOC
+  SOC -->|"response actions"| ACT
+  ACT -.->|"closed-loop feedback: new policy, detection, or gate"| CP
+  ACT -.-> AIR
