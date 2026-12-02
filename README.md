@@ -53,24 +53,4 @@ Version 0.1.0, working draft dated 2026-12-01. This is a local repository with n
 
 ## License
 
-Copyright © 2026 Arvind Janardhanan ([@arvindiyu](https://github.com/arvindiyu)).
-
-- **Whitepaper, model, examples, diagrams, and docs:** [Creative Commons Attribution-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/) (CC BY-SA 4.0). The full legal code is in [LICENSE](LICENSE).
-- **Code in [scripts/](scripts/):** [MIT License](LICENSE-CODE).
-
-You may share and adapt this work for any purpose, including commercially, if you:
-
-1. **Give credit** to the author, link to the license, and state whether you made changes.
-2. **Share alike.** If you publish an adapted version, license it under CC BY-SA 4.0 or a compatible license.
-
-Adapting the material for use inside your own organization does not require you to publish your changes.
-
-### How to credit this work
-
-> "From Many Reports to Few Fixes: A Vendor-Neutral Control Architecture for Code, Cloud, Endpoint, and AI Security" by Arvind Janardhanan, licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
-
-For adaptations, add a note such as "Adapted from …" and describe what changed. Citation metadata is in [CITATION.cff](CITATION.cff).
-
-## Contributing
-
-Corrections, new controls, worked examples, and better sources are welcome. Run `python3 scripts/validate_whitepaper.py` before proposing a change. By contributing, you agree that your contribution is licensed under the same terms as the file it changes: CC BY-SA 4.0 for content and MIT for code.
+This work is licensed under the [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/) (CC BY 4.0). The full legal code is in [LICENSE](LICENSE). You may share and adapt the material for any purpose, provided you give appropriate credit, link to the license, and indicate whether changes were made.

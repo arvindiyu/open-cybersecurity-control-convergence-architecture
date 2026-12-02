@@ -7,8 +7,7 @@
 | **Status** | For review. Standards versions verified as of this date ([references](docs/references.md)) |
 | **Audience** | Security architecture, application security, cloud security, security operations, platform engineering, AI platform, governance and compliance |
 | **Scope** | Controls from the developer workstation to runtime, edge, endpoint, identity, SaaS, AI systems, and security operations |
-| **Author** | Arvind Janardhanan ([@arvindiyu](https://github.com/arvindiyu)) |
-| **License** | © 2026 Arvind Janardhanan. [CC BY-SA 4.0](LICENSE). Reuse requires credit; published adaptations must use the same license |
+| **License** | [CC BY 4.0](LICENSE) |
 
 ## How to read this paper
 
