@@ -1,3 +1,9 @@
+---
+layout: default
+title: "Control Convergence"
+permalink: /
+---
+
 # From Many Reports to Few Fixes: A Vendor-Neutral Control Architecture for Code, Cloud, Endpoint, and AI Security
 
 | | |
