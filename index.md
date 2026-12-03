@@ -1,5 +1,6 @@
 ---
 layout: default
+title: "Control Convergence"
 ---
 
 {% include_relative WHITEPAPER.md %}
