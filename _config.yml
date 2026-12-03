@@ -1,1 +1,15 @@
 title: "Control Convergence"
+
+plugins:
+  - jekyll-optional-front-matter
+  - jekyll-relative-links
+
+relative_links:
+  enabled: true
+
+defaults:
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: default
