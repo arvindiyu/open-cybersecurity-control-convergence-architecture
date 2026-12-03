@@ -1,7 +1,3 @@
----
-title: "From Many Reports to Few Fixes: A Vendor-Neutral Control Architecture for Code, Cloud, Endpoint, and AI Security"
----
-
 # From Many Reports to Few Fixes: A Vendor-Neutral Control Architecture for Code, Cloud, Endpoint, and AI Security
 
 | | |
