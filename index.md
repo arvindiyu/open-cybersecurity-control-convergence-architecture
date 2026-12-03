@@ -3,7 +3,10 @@ layout: default
 title: "Control Convergence"
 ---
 
+{% capture whitepaper %}
 {% include_relative WHITEPAPER.md %}
+{% endcapture %}
+{{ whitepaper | markdownify | rellinks }}
 
 <script type="module">
   import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@12/dist/mermaid.esm.min.mjs';
