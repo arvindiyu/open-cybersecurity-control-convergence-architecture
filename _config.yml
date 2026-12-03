@@ -1,3 +1,6 @@
+readme_index:
+  enabled: false
+
 title: "Control Convergence"
 
 plugins:
