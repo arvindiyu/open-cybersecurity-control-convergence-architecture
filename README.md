@@ -1,4 +1,5 @@
 # Control Map Whitepaper
+# Open Cybersecurity Control Convergence Architecture
 
 A vendor-neutral control architecture for code, cloud, endpoint, identity, SaaS, and AI security. It focuses on **controls**: what each one does, where it lives in the lifecycle, what it consumes, what it produces, and which functional team owns the operating burden.
 
