@@ -1,0 +1,5 @@
+{% unless page.url == "/" or page.url == "/index.html" %}
+<nav class="site-nav" aria-label="Site navigation">
+  <a href="{{ '/' | relative_url }}">← Home</a>
+</nav>
+{% endunless %}
