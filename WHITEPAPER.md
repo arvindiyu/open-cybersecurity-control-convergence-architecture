@@ -1,6 +1,6 @@
 ---
 layout: default
-title: From Many Reports to Few Fixes: A Vendor-Neutral Control Architecture for Code, Cloud, Endpoint, and AI Security
+title: "From Many Reports to Few Fixes: A Vendor-Neutral Control Architecture for Code, Cloud, Endpoint, and AI Security"
 permalink: /whitepaper.html
 ---
 
